@@ -1,7 +1,7 @@
 JavaScript is a programming language that is used primarily to add interactivity to web pages.
 
 # Syntax and Semantics
-JavaScript syntax consists of rules and guidelines that dictate how JavaScript code should be written. Hey is a list of some of the elements I used in the JavaScript Block:
+JavaScript syntax consists of rules and guidelines that dictate how JavaScript code should be written. Here is a list of some of the elements I used in the JavaScript Block:
 * **Statements**: JavaScript code is made from statements, that instruct the computer what to do. Although JavaScrip syntax is relaxed on the use of semicolons, it is best practice to end each statement with a semicolon.
 * **Variables**: Variables are used to store data values in JavaScript. They are created using the 'var' or 'let' keyword, followed by a variable name and an optional value.
 * **Functions**: Functions are reusable blocks of code that perform a specific task. They are created using the function keyword, followed by a function name, a set of parentheses that can optionally include input parameters, and a block of code.
@@ -17,7 +17,6 @@ Overall, understanding the syntax and semantics of JavaScript is essential for w
 # Data Structures and Libraries
 JavaScript has a variety of built-in data structures and libraries that can be used to handle complex data and tasks. Understanding these data structures and libraries is essential for building robust and efficient JavaScript applications.
 
-**Data Structures**
 Some of the most commonly used data structures in JavaScript include:
 
 * **Arrays:** Arrays are collections of values that can be accessed using numeric indices. They can contain any type of data and are very versatile for storing and manipulating collections of values.
@@ -25,7 +24,6 @@ Some of the most commonly used data structures in JavaScript include:
 * **Maps:** Maps are collections of key-value pairs that can have any type of data as the key or value. They are similar to objects, but offer more functionality and better performance for certain use cases.
 * **Sets:** Sets are collections of unique values that can be easily searched and manipulated.
 
-**Libraries**
 JavaScript also has a variety of libraries that can be used to simplify complex tasks and enhance the functionality of your applications. Some popular JavaScript libraries include:
 
 * **jQuery:** jQuery is a fast, small, and feature-rich JavaScript library that simplifies HTML document traversal and manipulation, event handling, animation, and AJAX interactions.
