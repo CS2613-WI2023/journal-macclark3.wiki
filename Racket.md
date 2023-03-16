@@ -153,7 +153,7 @@ _(displayln (send my-circle area)) ; prints 78.53981633974483_
 
 This program defines a class called circle% that has an init method that takes a radius argument and a area method that computes the area of the circle. The super-new method is used to call the superclass constructor. The new function is used to create an instance of the circle% class with a radius of 5, and the send function is used to call the area method on the instance.
 
-##3) Logic Programming:
+## 3) Logic Programming:
 Ref: https://www.tutorialspoint.com/prolog/prolog_introduction.htm, https://en.wikipedia.org/wiki/Logic_programming
 
 Logic programming is a programming paradigm that uses mathematical logic to represent and solve problems. In logic programming, programs are constructed by defining logical rules and constraints. Racket supports logic programming, and it provides a powerful logic programming system 
