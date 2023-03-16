@@ -118,7 +118,7 @@ The require form is used to load the gui library, and the frame% and button% cla
 
 Racket supports multiple programming paradigms, including:
 
-**1) Functional Programming:**
+**### 1) Functional Programming:**
 Ref: https://www.tutorialspoint.com/functional_programming/functional_programming_introduction.htm
 
 Functional programming is a programming paradigm that emphasizes the use of functions as the primary means of program construction and execution. In functional programming, functions are treated as first-class citizens, which means they can be passed as arguments, returned as values, and stored in variables.
