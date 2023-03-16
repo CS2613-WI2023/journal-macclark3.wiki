@@ -55,7 +55,7 @@ _(display (counter)) ; returns 2_
 The make-counter function returns a closure that increments a counter each time it is called. The let form is used to define the count variable in the lexical environment of the closure.
 
 
-# DataStructures and Libraries
+# Data Structures and Libraries
 
 Racket provides several built-in data structures, including lists, vectors, hash tables, and sets. Lists are a fundamental data structure in Racket, and they are represented using parentheses and commas:
 
