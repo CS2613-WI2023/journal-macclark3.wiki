@@ -118,7 +118,7 @@ The require form is used to load the gui library, and the frame% and button% cla
 
 Racket supports multiple programming paradigms, including:
 
-**### 1) Functional Programming:**
+## 1) Functional Programming:
 Ref: https://www.tutorialspoint.com/functional_programming/functional_programming_introduction.htm
 
 Functional programming is a programming paradigm that emphasizes the use of functions as the primary means of program construction and execution. In functional programming, functions are treated as first-class citizens, which means they can be passed as arguments, returned as values, and stored in variables.
@@ -134,7 +134,7 @@ _(define (factorial n)_
 
 This program uses a recursive function to compute the factorial of a number. The factorial function takes an integer n as input and returns the factorial of n.
 
-**2) Object-Oriented Programming:**
+## 2) Object-Oriented Programming:
 Ref: https://en.wikipedia.org/wiki/Object-oriented_programming
 
 Object-oriented programming is a programming paradigm that emphasizes the use of objects to represent real-world entities and the interactions between them. In object-oriented programming, objects are instances of classes, which define their properties and behavior. Racket supports object-oriented programming, and it provides a simple and effective object system called classes. Here is an example of an object-oriented program in Racket:
@@ -153,7 +153,7 @@ _(displayln (send my-circle area)) ; prints 78.53981633974483_
 
 This program defines a class called circle% that has an init method that takes a radius argument and a area method that computes the area of the circle. The super-new method is used to call the superclass constructor. The new function is used to create an instance of the circle% class with a radius of 5, and the send function is used to call the area method on the instance.
 
-**3) Logic Programming:**
+##3) Logic Programming:
 Ref: https://www.tutorialspoint.com/prolog/prolog_introduction.htm, https://en.wikipedia.org/wiki/Logic_programming
 
 Logic programming is a programming paradigm that uses mathematical logic to represent and solve problems. In logic programming, programs are constructed by defining logical rules and constraints. Racket supports logic programming, and it provides a powerful logic programming system 
