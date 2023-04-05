@@ -15,6 +15,7 @@ Functions can be created, or called from the built-in library. We call them usin
 <img width="128" alt="Screenshot 2023-04-05 at 3 46 15 PM" src="https://user-images.githubusercontent.com/75707696/230175871-e571b14a-6baf-4743-9218-9413526c9370.png">
 
 For control flow, MATLAB supports conditional statements, loops, and function calls. Conditional statements use 'if', 'elseif', and 'else' keywords to test conditions, and loops use 'for' and 'while' to repeat sections of code. Here is an example of conditional statements and loops:
+
 <img width="318" alt="Screenshot 2023-04-05 at 3 54 00 PM" src="https://user-images.githubusercontent.com/75707696/230177699-3b8dafc6-0a39-4ccf-bceb-345c2c1e2a9e.png">
 
 As MATLAB is an interpreted language, the code is executed line-by-line, rather than being compiled into machine code before it is executed. This is great for debugging and modifying code, but can make execution times slow for larger projects and applications. Memory is also managed dynamically, meaning that it is allocated and freed as it's needed during execution, very useful for when we are handling large data sets and dealing with complex algorithms. While there is no direct access to memory addresses, there is a range of functions for manipulating date structures and accessing system resources. Another benefit of MATLAB is that it has excellent support for interfacing with other programming languages and programs, including, C, Java, and Fortran.
